@@ -9,4 +9,5 @@
     <color name="text_dark">#3B1010</color>
     <color name="text_gray">#8A5A4A</color>
     <color name="dot_inactive">#E2CBA3</color>
+    <color name="primary_red">#C62828</color>
 </resources>
